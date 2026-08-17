@@ -1,0 +1,82 @@
+MAMA MADE MEAL PREP - DEMO SITE
+==============================
+Static site. No build step, no framework. Deploys like your other sites.
+
+
+WHAT IS IN HERE
+---------------
+index.html              The whole site, one page
+assets/css/main.css     Styles pulled out of the Claude Design export
+assets/js/main.js       Scroll reveals + the working order builder
+assets/img/             Her 7 real photos, including the logo
+.nojekyll               Stops GitHub Pages running Jekyll. Do not delete.
+
+
+PUTTING IT UP FOR HER TO SEE
+----------------------------
+Fastest option, and the one to use for a demo:
+
+1. New repo, name it something like mama-made-demo
+2. Drop these files in. index.html must be at the ROOT.
+3. Commit and push with GitHub Desktop
+4. Settings -> Pages -> Deploy from a branch, main, / (root)
+5. Two minutes later it is live at:
+   https://mariiiflan.github.io/mama-made-demo/
+
+That is the link you text her. Do not buy her a domain yet.
+
+
+THE ORDER BUILDER WORKS
+-----------------------
+This is the part worth pointing out when you send it. It is not a picture
+of a form, it actually runs:
+
+- Plus and minus buttons change quantities
+- The cart lists what she picked with line prices
+- Switching to Delivery adds the $8 fee automatically
+- City and time window selections update the summary
+- Place Order runs its confirmation, then resets
+
+The prices, meals, macros and cities all came out of her real menu.
+
+The one thing it does NOT do is send the order anywhere. It is a demo.
+If she buys, the next step is wiring it to email or text, same as the
+FormSubmit setup on flnxtech.com.
+
+
+WHAT TO CHANGE BEFORE SENDING
+-----------------------------
+Nothing has to change. But two things would make it land harder:
+
+1. HER REAL CONTACT INFO
+   Search index.html for the phone number and email in the footer and
+   swap in hers if you have them.
+
+2. THIS WEEK'S ACTUAL MENU
+   The five meals in here came from her existing menu. If she has posted
+   a newer one on Facebook or Instagram, swap the names, prices and
+   macros. Seeing this week's real food is what makes it feel like hers
+   rather than a template.
+
+   Meal names and prices live in TWO places, change both or they will
+   disagree:
+   - index.html, in the menu cards and the order list
+   - assets/js/main.js, in the MEALS array at the top
+
+
+IF SHE SAYS YES
+---------------
+Then you buy the domain, point it at a fresh repo, wire the order form
+to actually deliver, and quote the whole thing per the scope sheet.
+Do none of that before she says yes.
+
+
+NOTES
+-----
+- The original Claude Design export had 67 Liquid-style template tags in it
+  (double curly braces). Those break the GitHub Pages build. They are gone
+  from this version. Do not put the original Mama_Made_Meal_Prep.html file
+  in the repo.
+- Fonts load from Google Fonts, so it needs an internet connection.
+  Opening index.html by double clicking works fine.
+- Tested at 360, 375, 390, 430 and 768px. No horizontal scroll.
